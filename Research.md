@@ -21,6 +21,6 @@ Problem statement: Consulting services need a website to host their services on.
 
 Target audience: People who need consulting services in software and industrial engineering. People who are providing consulting services.
 
-Solution proposal: Casual readers can quickly find places to find their favorite books, and get new book suggestions. Book curators and reviewers can provide advice.
+Solution proposal: Create a website for a consulting company curated towards their work, their business model, and their customers. Allow them to host their services only, their customers to create accounts, and allow for passersby online to get information about the company.
 
-Data source: https://developers.google.com/books/ - API that stores information about tons of books and allows users to query based on interests.
+Data source: Google maps API, Facebook API, to show company locations and allow users to sign in via Facebook.
