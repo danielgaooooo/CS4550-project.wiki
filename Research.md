@@ -17,9 +17,9 @@ Solution proposal: Have an interface where people can log their height, weight, 
 Data source: https://developer.edamam.com/ - Food and nutritional analysis API. https://www.myfitnesspal.com/api - API to allow people to log their foods.
 
 # Idea 3
-Problem statement: Helping people find good books to read. A lot of the time, I feel like people are overwhelmed with all of the choices, especially with recommendations coming from every which way, like Amazon, NYTimes, and the Washington Post. Limiting the choices by allowing people to say what kind of books they want to read, this application will give a few suggestions.
+Problem statement: Consulting services need a website to host their services on. They need social media embedded, along with information about their employees, services, and methods to contact the company.
 
-Target audience: Casual readers and book reviewers. This application will allow book reviewers to post suggestions from all sorts of places, and users voting on these books will create a centralized book database to choose from. Casual readers can go to categories and see the top books in those categories and read reviews from various places on the web in one place.
+Target audience: People who need consulting services in software and industrial engineering. People who are providing consulting services.
 
 Solution proposal: Casual readers can quickly find places to find their favorite books, and get new book suggestions. Book curators and reviewers can provide advice.
 
