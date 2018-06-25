@@ -1,2 +1,2 @@
 # Admin
-Refer to logging in as Alice for all regular functionality. In addition, to being able to do normal CRUD operations on everything Alice can do, the admin also has access to a special admin page, where he/she can view profiles of users and also delete them.
+Refer to (logging in as Alice)[https://github.com/danielgaooooo/CS4550-project/wiki/Logging-in-as-Alice] for all regular functionality. In addition, to being able to do normal CRUD operations on everything Alice can do, the admin also has access to a special admin page, where he/she can view profiles of users and also delete them.
