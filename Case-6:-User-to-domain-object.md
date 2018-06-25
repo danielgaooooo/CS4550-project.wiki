@@ -1,0 +1,1 @@
+In the workout editor tab, you can create a workout via searching for exercises, and then adding them to your workout. That's how the user interacts with a domain object.
