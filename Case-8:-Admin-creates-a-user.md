@@ -1,0 +1,1 @@
+Log in as admin ('admin', 'admin'). Click register. Register a user. That's it. As a note, the register button normally would *not* appear if you were logged in, unless you were logged in as an admin.
