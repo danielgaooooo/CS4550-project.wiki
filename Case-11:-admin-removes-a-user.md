@@ -1,0 +1,1 @@
+Logging in as admin and navigating to the admin list, you can see a big red delete button next to each user. Clicking that button removes that user. That's all.
