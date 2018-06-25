@@ -1,1 +1,1 @@
-In the workout editor tab, you can create a workout via searching for exercises, and then adding them to your workout. That's how the user interacts with a domain object.
+In the workout editor tab, you can create a workout via searching for exercises, and then adding them to your workout. That's how the user interacts with a domain object. The user can go back and edit it by adding more exercises, deleting exercises, and renaming the workout, and if they want to, they can delete the whole workout as well.
