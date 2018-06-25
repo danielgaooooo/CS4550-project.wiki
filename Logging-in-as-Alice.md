@@ -1,0 +1,7 @@
+# Alice
+When you log in with the username and password "alice", you should see your profile page. Here, you can edit your personal information, which includes your username, first and last name, email, and phone number. You will also see your workouts listed here, if you have created any. I have created a couple dummy workouts. You will not be able to edit workouts here. <br><br>
+If you click "workout editor" in the top navigation bar, you should be led to a page, where on the left-hand side is a list of all workouts you created. You can delete them here, edit their names, and add new ones. Clicking on a workout allows you to open the search functionality, which allows you to search the external API for exercises by muscle group. Clicking on a search result gives you more detail, and allows you to add the exercise.<br>
+*NOTE:* The descriptions for some of the exercises are nonsense, and I'm not sure why. <br><br>
+If you click on "users" in the top navigation bar, you should see a list of all profiles. You can view them by clicking on the view button, and you should be able to view their public profiles, and the workouts they have created. You can click the star icon on their workouts to favorite them, and they will then appear on your profile page as well, where you can edit.<br><br>
+
+When you are tired of this, log out by clicking log-out at the top.
