@@ -1,0 +1,1 @@
+To test this, just create a workout. Each exercise item is a domain object, as it stores information like its name and description. By adding the exercise to your workout, you demonstrate the domain-domain object relationship.
