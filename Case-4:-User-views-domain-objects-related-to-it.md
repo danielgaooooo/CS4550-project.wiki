@@ -1,0 +1,1 @@
+Add a workout by using the search feature, picking the exercises you like. Once you've created that workout, you can now view it in your profile. User "alice" already has some default workouts I created. Just log in, and view her profile to see them listed. Each workout has its individual exercises laid out as well.
