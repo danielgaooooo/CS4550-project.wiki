@@ -1,0 +1,1 @@
+In the case 9 wiki page, where you have navigated to the admin list of users, simply click view on any of them. You are now in their profile editing page, and you can edit any of their personal information. 
