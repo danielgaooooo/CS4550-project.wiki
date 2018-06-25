@@ -1,0 +1,2 @@
+Once you have searched via the search feature, just click any of the results. That's literally all you need to do. The description will appear on the right. <br>
+*NOTE:* the exercise descriptions were NOT created by me, and some of them are gibberish, even though I did the best I could by filtering them for only English ones.
