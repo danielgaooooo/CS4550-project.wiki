@@ -1,0 +1,1 @@
+Log in as admin with admin credentials ('admin', 'admin'). Click the special admin page at the top navigation bar. You can now see all users (excluding yourself).
