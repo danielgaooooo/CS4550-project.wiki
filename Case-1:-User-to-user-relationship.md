@@ -1,0 +1,1 @@
+Log in as alice, with credentials "alice", "alice". Navigate to "users" via the top navigation bar. Click bob. You are now viewing bob's public profile. You can interact with bob by browsing his workouts, and favoriting the ones you like. Click the star to favorite, and view them from your profile now.
