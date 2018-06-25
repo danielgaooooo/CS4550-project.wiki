@@ -1,0 +1,1 @@
+Log in as any user, or even use this as an anonymous user. Click "workout editor" at the top navigation bar. You can now search for exercises. You can only save these results in a workout if you are logged in, however.
